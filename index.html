@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday! 🎂</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+    
+    <!-- Floating Balloons -->
+    <div class="balloons-container">
+        <div class="balloon balloon-1">🎈</div>
+        <div class="balloon balloon-2">🎈</div>
+        <div class="balloon balloon-3">🎈</div>
+        <div class="balloon balloon-4">🎈</div>
+        <div class="balloon balloon-5">🎈</div>
+        <div class="balloon balloon-6">🎈</div>
+    </div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero-section text-center">
+            <div class="hero-content fade-in">
+                <h1 class="birthday-title animate-title">
+                    <span class="letter">h</span>
+                    <span class="letter">a</span>
+                    <span class="letter">p</span>
+                    <span class="letter">p</span>
+                    <span class="letter">y</span>
+                    <span class="letter"> </span>
+                    <span class="letter">b</span>
+                    <span class="letter">i</span>
+                    <span class="letter">r</span>
+                    <span class="letter">t</span>
+                    <span class="letter">h</span>
+                    <span class="letter">d</span>
+                    <span class="letter">a</span>
+                    <span class="letter">y</span>
+                    <span class="letter">!</span>
+                    <span class="letter">!</span>
+                    <span class="letter">!</span>
+                    <span class="letter">j</span>
+                    <span class="letter">a</span>
+                    <span class="letter">n</span>
+                    <span class="letter">a</span>
+                    <span class="letter">n</span>
+                    <span class="letter">i</span>
+                    <span class="letter">🤗</span>
+                    <span class="letter">🌙</span>
+                </h1>
+                
+                <div class="cake-container bounce-in">
+                    <div class="cake">🎂</div>
+                </div>
+                
+                <p class="lead mt-4 fade-in-delay">Wishing you a day filled with happiness and joy!</p>
+                
+                <button class="btn btn-celebration mt-3" id="celebrate-btn">
+                    <i class="fas fa-gift"></i> Click to Celebrate! 🎉
+                </button>
+            </div>
+        </section>
+        
+        <!-- Gifts Section -->
+        <section class="gifts-section my-5">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-gifts"></i> Special Surprises <i class="fas fa-gifts"></i>
+            </h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="gift-card" data-tilt>
+                        <div class="gift-icon">🎁</div>
+                        <h3>Gift Box 1</h3>
+                        <p>A year full of amazing adventures!</p>
+                        <button class="btn btn-open-gift" onclick="openGift(1)">Open Gift</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-sm-6">
+                    <div class="gift-card" data-tilt>
+                        <div class="gift-icon">🎁</div>
+                        <h3>Gift Box 2</h3>
+                        <p>Endless laughter and smiles!</p>
+                        <button class="btn btn-open-gift" onclick="openGift(2)">Open Gift</button>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-sm-6">
+                    <div class="gift-card" data-tilt>
+                        <div class="gift-icon">🎁</div>
+                        <h3>Gift Box 3</h3>
+                        <p>Dreams that come true!</p>
+                        <button class="btn btn-open-gift" onclick="openGift(3)">Open Gift</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Cute Cats Section -->
+        <section class="cats-section my-5">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-heart"></i> Cute Cats for You! 🐱 <i class="fas fa-heart"></i>
+            </h2>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="cat-card">
+                        <div class="cat-gif-container">
+                            <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cute Cat" class="img-fluid rounded-4">
+                        </div>
+                        <p class="cat-label">Happy Birthday Purr! 🎉</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="cat-card">
+                        <div class="cat-gif-container">
+                            <img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" alt="Birthday Cat" class="img-fluid rounded-4">
+                        </div>
+                        <p class="cat-label">Party Time! 🎊</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="cat-card">
+                        <div class="cat-gif-container">
+                            <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" alt="Excited Cat" class="img-fluid rounded-4">
+                        </div>
+                        <p class="cat-label">So Excited! 😺</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="cat-card">
+                        <div class="cat-gif-container">
+                            <img src="https://media.giphy.com/media/BzyTuYCmvSORqs1ABM/giphy.gif" alt="Celebrating Cat" class="img-fluid rounded-4">
+                        </div>
+                        <p class="cat-label">Celebrate Good Times! 🎈</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="cat-card">
+                        <div class="cat-gif-container">
+                            <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="Happy Cat" class="img-fluid rounded-4">
+                        </div>
+                        <p class="cat-label">Meow-velous Day! 🌟</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Party Elements Section -->
+        <section class="party-section my-5 text-center">
+            <h2 class="section-title mb-5">
+                <i class="fas fa-music"></i> Let's Party! <i class="fas fa-music"></i>
+            </h2>
+            
+            <div class="party-elements">
+                <div class="party-item">
+                    <span class="party-emoji pulse-animation">🎉</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 0.2s">🎊</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 0.4s">🎈</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 0.6s">🎁</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 0.8s">🎂</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 1s">🍰</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 1.2s">🥳</span>
+                    <span class="party-emoji pulse-animation" style="animation-delay: 1.4s">🎵</span>
+                </div>
+            </div>
+            
+            <div class="mt-5">
+                <button class="btn btn-fireworks" id="fireworks-btn">
+                    <i class="fas fa-sparkles"></i> Launch Fireworks! 🎆
+                </button>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="text-center py-5">
+            <div class="footer-stars">✨ ⭐ ✨ ⭐ ✨</div>
+            <p class="mt-3">May this year bring you endless happiness!</p>
+            <p class="footer-love">Made with <span class="heart-beat">❤️</span> for your special day</p>
+        </footer>
+    </div>
+    
+    <!-- Gift Modal -->
+    <div class="modal fade" id="giftModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content gift-modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="gift-opened-animation">
+                        <div class="gift-opened-icon">🎊</div>
+                        <h3 class="mt-3" id="gift-title">Surprise!</h3>
+                        <p class="lead" id="gift-message">Your special gift message here!</p>
+                        <div class="gift-celebration">
+                            <span class="celebration-emoji">🎉</span>
+                            <span class="celebration-emoji">✨</span>
+                            <span class="celebration-emoji">🎁</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
